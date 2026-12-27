@@ -1,0 +1,100 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "category": "documentation",
+  "skills": [
+    {
+      "name": "buddy-github-add-educational-comments",
+      "category": "documentation",
+      "description": "Add educational comments to the file specified, or prompt asking for file to comment if one is not provided.",
+      "tags": [
+        "code",
+        "comments",
+        "educational",
+        "explanation"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "Only requested target files; no blanket edits or external publication.",
+      "source": {
+        "author": "GitHub awesome-copilot contributors",
+        "repository": "github/awesome-copilot",
+        "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+        "path": "skills/add-educational-comments/SKILL.md",
+        "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/add-educational-comments/SKILL.md",
+        "original_name": "add-educational-comments",
+        "blob_sha": "530a1f37bed1cda29075b8d846b5c7348632a8d1",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "notice": "versions/0.3.0/notices/github/LICENSE",
+        "notice_sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+      },
+      "path": "versions/0.3.0/skills/buddy-github-add-educational-comments/SKILL.md",
+      "sha256": "5273774d9b6628dcec97bc0b5ed66ff36bf235e65d4d79a43917d60e91df348d"
+    },
+    {
+      "name": "buddy-mattpocock-handoff",
+      "category": "documentation",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "tags": [
+        "handoff",
+        "context",
+        "summary"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "Explicit request only, redacted user-visible context; no private instructions or secrets.",
+      "source": {
+        "author": "Matt Pocock",
+        "repository": "mattpocock/skills",
+        "commit": "c00d7366b32ef2322bdf338c32962d7599c189d9",
+        "path": "skills/productivity/handoff/SKILL.md",
+        "url": "https://github.com/mattpocock/skills/blob/c00d7366b32ef2322bdf338c32962d7599c189d9/skills/productivity/handoff/SKILL.md",
+        "original_name": "handoff",
+        "blob_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "versions/0.3.0/notices/mattpocock/LICENSE",
+        "notice_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      },
+      "path": "versions/0.3.0/skills/buddy-mattpocock-handoff/SKILL.md",
+      "sha256": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05"
+    },
+    {
+      "name": "buddy-microsoft-github-issue-creator",
+      "category": "documentation",
+      "description": "Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue. Supports imag",
+      "tags": [
+        "github",
+        "issue",
+        "bug",
+        "report",
+        "markdown"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Draft locally; never submit externally without permission.",
+      "source": {
+        "author": "Microsoft",
+        "repository": "microsoft/skills",
+        "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+        "path": ".github/skills/github-issue-creator/SKILL.md",
+        "url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/skills/github-issue-creator/SKILL.md",
+        "original_name": "github-issue-creator",
+        "blob_sha": "4351dcd35e719b49c81fa3430708f103db9cdf82",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "79656060de00aa4659ad2c276d5be8830664d544",
+        "notice": "versions/0.3.0/notices/microsoft/LICENSE",
+        "notice_sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb"
+      },
+      "path": "versions/0.3.0/skills/buddy-microsoft-github-issue-creator/SKILL.md",
+      "sha256": "b6515408456d0eccf77ebd8418aec34f3f0ccdf25919a9486da24a8d0f029da8"
+    }
+  ]
+}

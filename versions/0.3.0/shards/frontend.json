@@ -1,0 +1,100 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "category": "frontend",
+  "skills": [
+    {
+      "name": "buddy-anthropics-brand-guidelines",
+      "category": "frontend",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "tags": [
+        "anthropic",
+        "brand",
+        "guidelines"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "For requested Anthropic brand-style use only; no affiliation/impersonation. Fonts and presentation tooling are optional host capabilities.",
+      "source": {
+        "author": "Anthropic",
+        "repository": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/brand-guidelines/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md",
+        "original_name": "brand-guidelines",
+        "blob_sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+        "license": "Apache-2.0",
+        "license_path": "skills/brand-guidelines/LICENSE.txt",
+        "license_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+        "notice": "versions/0.3.0/notices/anthropics/brand-guidelines-LICENSE.txt",
+        "notice_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      },
+      "path": "versions/0.3.0/skills/buddy-anthropics-brand-guidelines/SKILL.md",
+      "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"
+    },
+    {
+      "name": "buddy-anthropics-frontend-design",
+      "category": "frontend",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "tags": [
+        "frontend",
+        "visual",
+        "design",
+        "typography",
+        "css"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "No helper dependencies; follow user brief.",
+      "source": {
+        "author": "Anthropic",
+        "repository": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/frontend-design/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
+        "original_name": "frontend-design",
+        "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+        "license": "Apache-2.0",
+        "license_path": "skills/frontend-design/LICENSE.txt",
+        "license_blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+        "notice": "versions/0.3.0/notices/anthropics/frontend-design-LICENSE.txt",
+        "notice_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+      },
+      "path": "versions/0.3.0/skills/buddy-anthropics-frontend-design/SKILL.md",
+      "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+    },
+    {
+      "name": "buddy-google-labs-code-enhance-prompt",
+      "category": "frontend",
+      "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results.",
+      "tags": [
+        "stitch",
+        "prompt",
+        "ui",
+        "design"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Public documentation prerequisite; enhance locally, no product data transmission. Other linked skills are optional.",
+      "source": {
+        "author": "Google Labs Stitch contributors",
+        "repository": "google-labs-code/stitch-skills",
+        "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+        "path": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+        "url": "https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+        "original_name": "enhance-prompt",
+        "blob_sha": "04aec68becde63e5c1ea14a36c2a9ed51cedc056",
+        "license": "Apache-2.0",
+        "license_path": "LICENSE",
+        "license_blob_sha": "b31ddffd7a087dcdf4d780019f9b6b8c6db7f7b1",
+        "notice": "versions/0.3.0/notices/google-labs-code/LICENSE",
+        "notice_sha256": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42"
+      },
+      "path": "versions/0.3.0/skills/buddy-google-labs-code-enhance-prompt/SKILL.md",
+      "sha256": "ccb200c798072438b642b1fa6a5c515563159e2fab3d56e813d76d8afa9a7ce6"
+    }
+  ]
+}

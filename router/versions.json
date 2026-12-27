@@ -6,5 +6,9 @@
   "0.2.0": {
     "sha256": "acfeff56af93f083d3d08961ae659f358599cec7c75bf566ced9f42fc9ee8d99",
     "path": "router/versions/0.2.0/SKILL.md"
+  },
+  "0.3.0": {
+    "sha256": "5b018bf2e49e6e79ea1a98939c7c285326be39e348ab01f71b94706dd79d6f8e",
+    "path": "router/versions/0.3.0/SKILL.md"
   }
 }

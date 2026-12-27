@@ -1,0 +1,127 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "skill_count": 12,
+  "shards": [
+    {
+      "category": "architecture",
+      "path": "versions/0.3.0/shards/architecture.json",
+      "sha256": "fb5a025846a5c086e92116bbcc1f35189db7ce442a3f368c2cfd528588684e27",
+      "names": [
+        "buddy-github-architecture-blueprint-generator",
+        "buddy-mattpocock-grilling"
+      ],
+      "tags": [
+        "architecture",
+        "blueprint",
+        "codebase",
+        "decision",
+        "design",
+        "diagram",
+        "grill",
+        "interview",
+        "plan"
+      ]
+    },
+    {
+      "category": "backend",
+      "path": "versions/0.3.0/shards/backend.json",
+      "sha256": "47abaabf57b42a13f080daf12098f16675863a86562956d5411a5e016ea76131",
+      "names": [
+        "buddy-github-api-breaking-change-detector"
+      ],
+      "tags": [
+        "api",
+        "backend",
+        "breaking",
+        "change",
+        "contract",
+        "csharp",
+        "typescript"
+      ]
+    },
+    {
+      "category": "documentation",
+      "path": "versions/0.3.0/shards/documentation.json",
+      "sha256": "d6772ed14b7cea945ae5334b2381211f828fbc6989f22c34cd189289836d0586",
+      "names": [
+        "buddy-github-add-educational-comments",
+        "buddy-mattpocock-handoff",
+        "buddy-microsoft-github-issue-creator"
+      ],
+      "tags": [
+        "bug",
+        "code",
+        "comments",
+        "context",
+        "documentation",
+        "educational",
+        "explanation",
+        "github",
+        "handoff",
+        "issue",
+        "markdown",
+        "report",
+        "summary"
+      ]
+    },
+    {
+      "category": "frontend",
+      "path": "versions/0.3.0/shards/frontend.json",
+      "sha256": "796248c4f69d458c56bf7775f9cb22d91dba8b112ee4f9db3c5473c07cea7c5b",
+      "names": [
+        "buddy-anthropics-brand-guidelines",
+        "buddy-anthropics-frontend-design",
+        "buddy-google-labs-code-enhance-prompt"
+      ],
+      "tags": [
+        "anthropic",
+        "brand",
+        "css",
+        "design",
+        "frontend",
+        "guidelines",
+        "prompt",
+        "stitch",
+        "typography",
+        "ui",
+        "visual"
+      ]
+    },
+    {
+      "category": "quality",
+      "path": "versions/0.3.0/shards/quality.json",
+      "sha256": "63ba627d0def32bcbdae424d3cf319502b91b937bab2c4531ae96355b309ddf1",
+      "names": [
+        "buddy-cloudflare-web-perf",
+        "buddy-obra-receiving-code-review"
+      ],
+      "tags": [
+        "accessibility",
+        "feedback",
+        "lighthouse",
+        "performance",
+        "quality",
+        "regression",
+        "review",
+        "vitals",
+        "web"
+      ]
+    },
+    {
+      "category": "testing",
+      "path": "versions/0.3.0/shards/testing.json",
+      "sha256": "86eadaab786e04116bf5e48fcb6cf0607dc52b3f5fa5de08c18fc4120d6a9689",
+      "names": [
+        "buddy-obra-verification-before-completion"
+      ],
+      "tags": [
+        "completion",
+        "evidence",
+        "testing",
+        "tests",
+        "verification"
+      ]
+    }
+  ]
+}

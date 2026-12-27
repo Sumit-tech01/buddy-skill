@@ -1,0 +1,38 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "category": "testing",
+  "skills": [
+    {
+      "name": "buddy-obra-verification-before-completion",
+      "category": "testing",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "tags": [
+        "verification",
+        "tests",
+        "completion",
+        "evidence"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Use authorized verification commands; no destructive reverts or publishing without approval.",
+      "source": {
+        "author": "Jesse Vincent (obra/superpowers)",
+        "repository": "obra/superpowers",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md",
+        "original_name": "verification-before-completion",
+        "blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "notice": "versions/0.3.0/notices/obra/LICENSE",
+        "notice_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      },
+      "path": "versions/0.3.0/skills/buddy-obra-verification-before-completion/SKILL.md",
+      "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+    }
+  ]
+}

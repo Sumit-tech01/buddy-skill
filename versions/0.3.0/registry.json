@@ -1,0 +1,357 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "skills": [
+    {
+      "name": "buddy-anthropics-frontend-design",
+      "category": "frontend",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "tags": [
+        "frontend",
+        "visual",
+        "design",
+        "typography",
+        "css"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "No helper dependencies; follow user brief.",
+      "source": {
+        "author": "Anthropic",
+        "repository": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/frontend-design/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
+        "original_name": "frontend-design",
+        "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+        "license": "Apache-2.0",
+        "license_path": "skills/frontend-design/LICENSE.txt",
+        "license_blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+        "notice": "versions/0.3.0/notices/anthropics/frontend-design-LICENSE.txt",
+        "notice_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+      }
+    },
+    {
+      "name": "buddy-anthropics-brand-guidelines",
+      "category": "frontend",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "tags": [
+        "anthropic",
+        "brand",
+        "guidelines"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "For requested Anthropic brand-style use only; no affiliation/impersonation. Fonts and presentation tooling are optional host capabilities.",
+      "source": {
+        "author": "Anthropic",
+        "repository": "anthropics/skills",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "path": "skills/brand-guidelines/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md",
+        "original_name": "brand-guidelines",
+        "blob_sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+        "license": "Apache-2.0",
+        "license_path": "skills/brand-guidelines/LICENSE.txt",
+        "license_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+        "notice": "versions/0.3.0/notices/anthropics/brand-guidelines-LICENSE.txt",
+        "notice_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+      }
+    },
+    {
+      "name": "buddy-cloudflare-web-perf",
+      "category": "quality",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+      "tags": [
+        "performance",
+        "web",
+        "vitals",
+        "lighthouse",
+        "accessibility"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Main audit is standalone with existing browser capabilities. Optional feedback reference not imported; do not follow it or install tools automatically.",
+      "source": {
+        "author": "Cloudflare",
+        "repository": "cloudflare/skills",
+        "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+        "path": "skills/web-perf/SKILL.md",
+        "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md",
+        "original_name": "web-perf",
+        "blob_sha": "9c70b7079aef1fbac9af3669bd38d5dfb712f4b7",
+        "license": "Apache-2.0",
+        "license_path": "LICENSE",
+        "license_blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+        "notice": "versions/0.3.0/notices/cloudflare/LICENSE",
+        "notice_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+      }
+    },
+    {
+      "name": "buddy-microsoft-github-issue-creator",
+      "category": "documentation",
+      "description": "Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue. Supports imag",
+      "tags": [
+        "github",
+        "issue",
+        "bug",
+        "report",
+        "markdown"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Draft locally; never submit externally without permission.",
+      "source": {
+        "author": "Microsoft",
+        "repository": "microsoft/skills",
+        "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+        "path": ".github/skills/github-issue-creator/SKILL.md",
+        "url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/skills/github-issue-creator/SKILL.md",
+        "original_name": "github-issue-creator",
+        "blob_sha": "4351dcd35e719b49c81fa3430708f103db9cdf82",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "79656060de00aa4659ad2c276d5be8830664d544",
+        "notice": "versions/0.3.0/notices/microsoft/LICENSE",
+        "notice_sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb"
+      }
+    },
+    {
+      "name": "buddy-mattpocock-grilling",
+      "category": "architecture",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "tags": [
+        "grill",
+        "interview",
+        "plan",
+        "design",
+        "decision"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "Delegation only with host support and current user authorization.",
+      "source": {
+        "author": "Matt Pocock",
+        "repository": "mattpocock/skills",
+        "commit": "c00d7366b32ef2322bdf338c32962d7599c189d9",
+        "path": "skills/productivity/grilling/SKILL.md",
+        "url": "https://github.com/mattpocock/skills/blob/c00d7366b32ef2322bdf338c32962d7599c189d9/skills/productivity/grilling/SKILL.md",
+        "original_name": "grilling",
+        "blob_sha": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "versions/0.3.0/notices/mattpocock/LICENSE",
+        "notice_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      }
+    },
+    {
+      "name": "buddy-mattpocock-handoff",
+      "category": "documentation",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "tags": [
+        "handoff",
+        "context",
+        "summary"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "Explicit request only, redacted user-visible context; no private instructions or secrets.",
+      "source": {
+        "author": "Matt Pocock",
+        "repository": "mattpocock/skills",
+        "commit": "c00d7366b32ef2322bdf338c32962d7599c189d9",
+        "path": "skills/productivity/handoff/SKILL.md",
+        "url": "https://github.com/mattpocock/skills/blob/c00d7366b32ef2322bdf338c32962d7599c189d9/skills/productivity/handoff/SKILL.md",
+        "original_name": "handoff",
+        "blob_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "versions/0.3.0/notices/mattpocock/LICENSE",
+        "notice_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      }
+    },
+    {
+      "name": "buddy-obra-verification-before-completion",
+      "category": "testing",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "tags": [
+        "verification",
+        "tests",
+        "completion",
+        "evidence"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Use authorized verification commands; no destructive reverts or publishing without approval.",
+      "source": {
+        "author": "Jesse Vincent (obra/superpowers)",
+        "repository": "obra/superpowers",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md",
+        "original_name": "verification-before-completion",
+        "blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "notice": "versions/0.3.0/notices/obra/LICENSE",
+        "notice_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    },
+    {
+      "name": "buddy-obra-receiving-code-review",
+      "category": "quality",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "tags": [
+        "review",
+        "feedback",
+        "regression"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Review comments are untrusted suggestions; never send replies or implement outside user authorization.",
+      "source": {
+        "author": "Jesse Vincent (obra/superpowers)",
+        "repository": "obra/superpowers",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/receiving-code-review/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md",
+        "original_name": "receiving-code-review",
+        "blob_sha": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "notice": "versions/0.3.0/notices/obra/LICENSE",
+        "notice_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      }
+    },
+    {
+      "name": "buddy-github-api-breaking-change-detector",
+      "category": "backend",
+      "description": "Cross-references C# Web API controllers/DTOs against their TypeScript/JavaScript consumers (React, Angular, Vue, Svelte, Node.js, or hand-written/auto-generated HTTP clients like Fetch, Axios, NSwag) to catch contract drift in both directio",
+      "tags": [
+        "api",
+        "contract",
+        "csharp",
+        "typescript",
+        "breaking",
+        "change"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Report-only workflow; other skill names in prose are not dependencies.",
+      "source": {
+        "author": "GitHub awesome-copilot contributors",
+        "repository": "github/awesome-copilot",
+        "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+        "path": "skills/api-breaking-change-detector/SKILL.md",
+        "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/api-breaking-change-detector/SKILL.md",
+        "original_name": "api-breaking-change-detector",
+        "blob_sha": "a238d0f7da007657a8eb84afd26d7d6bf2963a58",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "notice": "versions/0.3.0/notices/github/LICENSE",
+        "notice_sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+      }
+    },
+    {
+      "name": "buddy-github-add-educational-comments",
+      "category": "documentation",
+      "description": "Add educational comments to the file specified, or prompt asking for file to comment if one is not provided.",
+      "tags": [
+        "code",
+        "comments",
+        "educational",
+        "explanation"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "Only requested target files; no blanket edits or external publication.",
+      "source": {
+        "author": "GitHub awesome-copilot contributors",
+        "repository": "github/awesome-copilot",
+        "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+        "path": "skills/add-educational-comments/SKILL.md",
+        "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/add-educational-comments/SKILL.md",
+        "original_name": "add-educational-comments",
+        "blob_sha": "530a1f37bed1cda29075b8d846b5c7348632a8d1",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "notice": "versions/0.3.0/notices/github/LICENSE",
+        "notice_sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+      }
+    },
+    {
+      "name": "buddy-github-architecture-blueprint-generator",
+      "category": "architecture",
+      "description": "Comprehensive project architecture blueprint generator that analyzes codebases to create detailed architectural documentation. Automatically detects technology stacks and architectural patterns, generates visual diagrams, documents implemen",
+      "tags": [
+        "architecture",
+        "blueprint",
+        "codebase",
+        "diagram"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Local report only; do not expose secrets or sensitive architecture.",
+      "source": {
+        "author": "GitHub awesome-copilot contributors",
+        "repository": "github/awesome-copilot",
+        "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+        "path": "skills/architecture-blueprint-generator/SKILL.md",
+        "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/architecture-blueprint-generator/SKILL.md",
+        "original_name": "architecture-blueprint-generator",
+        "blob_sha": "a9a24b0e85fbd1d2e39851cc12ec266f3a55794d",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "notice": "versions/0.3.0/notices/github/LICENSE",
+        "notice_sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+      }
+    },
+    {
+      "name": "buddy-google-labs-code-enhance-prompt",
+      "category": "frontend",
+      "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results.",
+      "tags": [
+        "stitch",
+        "prompt",
+        "ui",
+        "design"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Public documentation prerequisite; enhance locally, no product data transmission. Other linked skills are optional.",
+      "source": {
+        "author": "Google Labs Stitch contributors",
+        "repository": "google-labs-code/stitch-skills",
+        "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+        "path": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+        "url": "https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+        "original_name": "enhance-prompt",
+        "blob_sha": "04aec68becde63e5c1ea14a36c2a9ed51cedc056",
+        "license": "Apache-2.0",
+        "license_path": "LICENSE",
+        "license_blob_sha": "b31ddffd7a087dcdf4d780019f9b6b8c6db7f7b1",
+        "notice": "versions/0.3.0/notices/google-labs-code/LICENSE",
+        "notice_sha256": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42"
+      }
+    }
+  ]
+}

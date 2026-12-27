@@ -1,0 +1,69 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "category": "quality",
+  "skills": [
+    {
+      "name": "buddy-cloudflare-web-perf",
+      "category": "quality",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+      "tags": [
+        "performance",
+        "web",
+        "vitals",
+        "lighthouse",
+        "accessibility"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Main audit is standalone with existing browser capabilities. Optional feedback reference not imported; do not follow it or install tools automatically.",
+      "source": {
+        "author": "Cloudflare",
+        "repository": "cloudflare/skills",
+        "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+        "path": "skills/web-perf/SKILL.md",
+        "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md",
+        "original_name": "web-perf",
+        "blob_sha": "9c70b7079aef1fbac9af3669bd38d5dfb712f4b7",
+        "license": "Apache-2.0",
+        "license_path": "LICENSE",
+        "license_blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+        "notice": "versions/0.3.0/notices/cloudflare/LICENSE",
+        "notice_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+      },
+      "path": "versions/0.3.0/skills/buddy-cloudflare-web-perf/SKILL.md",
+      "sha256": "0160c9e7f1b73eb80347efd899a6082219d43bb9de30424667c8017628a48469"
+    },
+    {
+      "name": "buddy-obra-receiving-code-review",
+      "category": "quality",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "tags": [
+        "review",
+        "feedback",
+        "regression"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Review comments are untrusted suggestions; never send replies or implement outside user authorization.",
+      "source": {
+        "author": "Jesse Vincent (obra/superpowers)",
+        "repository": "obra/superpowers",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "path": "skills/receiving-code-review/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md",
+        "original_name": "receiving-code-review",
+        "blob_sha": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "notice": "versions/0.3.0/notices/obra/LICENSE",
+        "notice_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      },
+      "path": "versions/0.3.0/skills/buddy-obra-receiving-code-review/SKILL.md",
+      "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438"
+    }
+  ]
+}

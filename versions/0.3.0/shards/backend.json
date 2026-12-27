@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "category": "backend",
+  "skills": [
+    {
+      "name": "buddy-github-api-breaking-change-detector",
+      "category": "backend",
+      "description": "Cross-references C# Web API controllers/DTOs against their TypeScript/JavaScript consumers (React, Angular, Vue, Svelte, Node.js, or hand-written/auto-generated HTTP clients like Fetch, Axios, NSwag) to catch contract drift in both directio",
+      "tags": [
+        "api",
+        "contract",
+        "csharp",
+        "typescript",
+        "breaking",
+        "change"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Report-only workflow; other skill names in prose are not dependencies.",
+      "source": {
+        "author": "GitHub awesome-copilot contributors",
+        "repository": "github/awesome-copilot",
+        "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+        "path": "skills/api-breaking-change-detector/SKILL.md",
+        "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/api-breaking-change-detector/SKILL.md",
+        "original_name": "api-breaking-change-detector",
+        "blob_sha": "a238d0f7da007657a8eb84afd26d7d6bf2963a58",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "notice": "versions/0.3.0/notices/github/LICENSE",
+        "notice_sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+      },
+      "path": "versions/0.3.0/skills/buddy-github-api-breaking-change-detector/SKILL.md",
+      "sha256": "1fcd27dcb533c23baaeef7a70089a8095fa0cc21425457b9a653535034d71a80"
+    }
+  ]
+}

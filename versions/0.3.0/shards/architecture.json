@@ -1,0 +1,70 @@
+{
+  "schema": 2,
+  "version": "0.3.0",
+  "category": "architecture",
+  "skills": [
+    {
+      "name": "buddy-github-architecture-blueprint-generator",
+      "category": "architecture",
+      "description": "Comprehensive project architecture blueprint generator that analyzes codebases to create detailed architectural documentation. Automatically detects technology stacks and architectural patterns, generates visual diagrams, documents implemen",
+      "tags": [
+        "architecture",
+        "blueprint",
+        "codebase",
+        "diagram"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "auto",
+      "limitations": "Local report only; do not expose secrets or sensitive architecture.",
+      "source": {
+        "author": "GitHub awesome-copilot contributors",
+        "repository": "github/awesome-copilot",
+        "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+        "path": "skills/architecture-blueprint-generator/SKILL.md",
+        "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/architecture-blueprint-generator/SKILL.md",
+        "original_name": "architecture-blueprint-generator",
+        "blob_sha": "a9a24b0e85fbd1d2e39851cc12ec266f3a55794d",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "notice": "versions/0.3.0/notices/github/LICENSE",
+        "notice_sha256": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823"
+      },
+      "path": "versions/0.3.0/skills/buddy-github-architecture-blueprint-generator/SKILL.md",
+      "sha256": "a6a6f7a3b7a8210a9a391f2da3f3945bf86505341fd677eb2eb62e599520f512"
+    },
+    {
+      "name": "buddy-mattpocock-grilling",
+      "category": "architecture",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "tags": [
+        "grill",
+        "interview",
+        "plan",
+        "design",
+        "decision"
+      ],
+      "status": "upstream-original",
+      "active": true,
+      "invocation": "explicit",
+      "limitations": "Delegation only with host support and current user authorization.",
+      "source": {
+        "author": "Matt Pocock",
+        "repository": "mattpocock/skills",
+        "commit": "c00d7366b32ef2322bdf338c32962d7599c189d9",
+        "path": "skills/productivity/grilling/SKILL.md",
+        "url": "https://github.com/mattpocock/skills/blob/c00d7366b32ef2322bdf338c32962d7599c189d9/skills/productivity/grilling/SKILL.md",
+        "original_name": "grilling",
+        "blob_sha": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
+        "license": "MIT",
+        "license_path": "LICENSE",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "versions/0.3.0/notices/mattpocock/LICENSE",
+        "notice_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+      },
+      "path": "versions/0.3.0/skills/buddy-mattpocock-grilling/SKILL.md",
+      "sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb"
+    }
+  ]
+}

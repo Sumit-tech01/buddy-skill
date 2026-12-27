@@ -13,7 +13,7 @@ function regular(file){
  const safe=noLinks(file);if(!fs.lstatSync(safe).isFile())fail('Expected regular file: '+safe);return fs.readFileSync(safe);
 }
 function routerFor(v){
- const meta=knownVersions[v];if(!meta||!['0.1.0','0.2.0'].includes(v))fail('Unknown router version: '+v);
+ const meta=knownVersions[v];if(!meta||!['0.1.0','0.2.0','0.3.0'].includes(v))fail('Unknown router version: '+v);
  const b=regular(path.join(root,'router','versions',v,'SKILL.md'));if(sha(b)!==meta.sha256)fail('Router digest mismatch: '+v);return b;
 }
 function indexHash(){
@@ -48,7 +48,7 @@ function destination(a){
 }
 function save(command,args){
  const a=parse(args,['--agent','--project','--target','--dry-run']);
- const dest=destination(a),to=command==='rollback'?'0.1.0':version,target=routerFor(to);
+ const dest=destination(a),to=command==='rollback'?'0.2.0':version,target=routerFor(to);
  if(!fs.existsSync(dest)){
   if(command!=='install')fail('No installed router to '+command);
   if(a['--dry-run']){console.log('Would install one router file: '+dest);return;}
@@ -57,8 +57,8 @@ function save(command,args){
  const before=regular(dest),beforeHash=sha(before);
  if(beforeHash===sha(target)){console.log('Already installed: '+dest);return;}
  if(command==='install')fail('Conflicting file; no overwrite: '+dest);
- const from=command==='update'?'0.1.0':version;
- if(beforeHash!==knownVersions[from]?.sha256)fail('Unknown or modified installed router; no overwrite');
+ const from=Object.keys(knownVersions).find(v=>knownVersions[v].sha256===beforeHash);
+ if(!from||(command==='rollback'&&from!==version))fail('Unknown or modified installed router; no overwrite');
  if(a['--dry-run']){console.log('Would '+command+' '+from+' -> '+to+': '+dest);return;}
  // Work in the same directory and replace atomically only after another exact-content check.
  // This is not protection against an adversarial concurrent filesystem writer.
@@ -76,19 +76,44 @@ async function list(args){
  const selected=index.shards.filter(s=>!a['--category']||s.category===a['--category']);if(!selected.length)fail('Unknown category');
  for(const descriptor of selected){const shard=verifyShard(JSON.parse(await readVerified(read,descriptor.path,descriptor.sha256)),descriptor);for(const s of shard.skills)console.log(s.name+'\t'+s.category+'\t'+s.description);}
 }
+function discover(args){
+ const a=parse(args,['--source','--name']);if(a.pos.length)fail('discover takes no positional arguments');
+ const data=JSON.parse(regular(path.join(root,'versions/0.3.0/sources.json')));
+ let count=0;
+ for(const repo of data.repositories){
+  if(a['--source']&&!repo.repository.toLowerCase().includes(a['--source'].toLowerCase()))continue;
+  for(const p of repo.reference_only_paths){
+   if(a['--name']&&!p.toLowerCase().includes(a['--name'].toLowerCase()))continue;
+   console.log(repo.repository+'\t'+p+'\tREFERENCE ONLY'); count++;
+  }
+ }
+ console.error(count+' reference-only matches; not installed or enabled');
+}
 async function validate(){
  const index=verifyIndex(JSON.parse(await readVerified(read,prefix+'index.json',indexHash())));
- for(const d of index.shards) await resolveSelection(read,indexHash(),{category:d.category},true);
+ for(const d of index.shards){
+  const shard=verifyShard(JSON.parse(await readVerified(read,d.path,d.sha256)),d);
+  for(const s of shard.skills){
+   await resolveSelection(read,indexHash(),{name:s.name},true);
+   const notice=await readVerified(read,s.source.notice,s.source.notice_sha256);
+   const blob=crypto.createHash('sha1').update(Buffer.from('blob '+notice.length+'\0')).update(notice).digest('hex');
+   if(blob!==s.source.license_blob_sha)fail('Upstream license blob mismatch');
+  }
+ }
+ const old2=routerFor('0.2.0').toString('utf8'),idx2=regular(path.join(root,'versions/0.2.0/index.json'));
+ if(!old2.includes('Index SHA-256: '+sha(idx2)))fail('V0.2 index digest mismatch');
+ for(const d of JSON.parse(idx2).shards){const sh=regular(path.join(root,d.path));if(sha(sh)!==d.sha256)fail('V0.2 shard digest mismatch');for(const s of JSON.parse(sh).skills){if(sha(regular(path.join(root,s.path)))!==s.sha256)fail('V0.2 skill digest mismatch');}}
  const old=routerFor('0.1.0').toString('utf8'),oldData=regular(path.join(root,'catalog.json'));
  if(!old.includes('Catalog SHA-256: '+sha(oldData)))fail('Legacy catalog digest mismatch');
  for(const s of JSON.parse(oldData).skills){if(sha(regular(path.join(root,s.path)))!==s.sha256)fail('Legacy skill integrity mismatch');}
- console.log('Validated '+index.skill_count+' skills in '+index.shards.length+' categories; legacy V0.1 catalog preserved');
+ console.log('Validated '+index.skill_count+' skills in '+index.shards.length+' categories; legacy V0.1 and V0.2 catalogs preserved');
 }
 async function main(){
  const [cmd,...args]=process.argv.slice(2);
- if(!cmd||['--help','help'].includes(cmd)){console.log('buddy-skill list [--category NAME]\nbuddy-skill show NAME\nbuddy-skill resolve --name NAME|--category NAME|--task TEXT\nbuddy-skill fetch --name NAME|--category NAME|--task TEXT\nbuddy-skill validate\nbuddy-skill install|update|rollback --agent codex|claude --project DIR [--dry-run]\nbuddy-skill install|update|rollback --target PATH/SKILL.md [--dry-run]');return;}
+ if(!cmd||['--help','help'].includes(cmd)){console.log('buddy-skill list [--category NAME]\nbuddy-skill discover [--source TEXT] [--name TEXT]\nbuddy-skill show NAME\nbuddy-skill resolve --name NAME|--category NAME|--task TEXT\nbuddy-skill fetch --name NAME|--category NAME|--task TEXT\nbuddy-skill validate\nbuddy-skill install|update|rollback --agent codex|claude --project DIR [--dry-run]\nbuddy-skill install|update|rollback --target PATH/SKILL.md [--dry-run]');return;}
  if(['install','update','rollback'].includes(cmd)){save(cmd,args);return;}
  if(cmd==='list'){await list(args);return;}
+ if(cmd==='discover'){discover(args);return;}
  if(cmd==='validate'){if(args.length)fail('validate takes no arguments');await validate();return;}
  if(cmd==='show'){
   if(args.length!==1)fail('Expected exactly one skill name');
