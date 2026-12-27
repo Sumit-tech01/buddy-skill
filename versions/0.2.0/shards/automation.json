@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "automation",
+  "skills": [
+    {
+      "name": "human-review-queue",
+      "category": "automation",
+      "description": "Design automation that holds consequential actions for human review while doing reversible work first.",
+      "tags": [
+        "approval",
+        "automation",
+        "human",
+        "queue",
+        "review"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/human-review-queue/SKILL.md",
+      "sha256": "3baa8d71378916b6e68b55314b821db7ce7b76160ada541139b3773d904040b4"
+    },
+    {
+      "name": "scheduled-digest",
+      "category": "automation",
+      "description": "Design a low-noise scheduled digest that deduplicates and distinguishes real changes from routine polling.",
+      "tags": [
+        "digest",
+        "monitor",
+        "notifications",
+        "schedule",
+        "scheduled"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/scheduled-digest/SKILL.md",
+      "sha256": "c9c4982c523f9ac80a9d9ea41b81800f8ab1e7d3e62c3246392b9b1a3a7434e6"
+    },
+    {
+      "name": "workflow-design",
+      "category": "automation",
+      "description": "Design a reliable scheduled or event-driven automation with durable state and dry-run behavior.",
+      "tags": [
+        "automation",
+        "design",
+        "dry",
+        "run",
+        "trigger",
+        "workflow"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/workflow-design/SKILL.md",
+      "sha256": "e538f36cb53bd1077ccd6d341af7342b0e37559dd58fd9143d960c739e962052"
+    }
+  ]
+}

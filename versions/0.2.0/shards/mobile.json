@@ -1,0 +1,39 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "mobile",
+  "skills": [
+    {
+      "name": "mobile-app",
+      "category": "mobile",
+      "description": "Design or implement portable mobile flows with offline and permission handling.",
+      "tags": [
+        "app",
+        "device",
+        "mobile",
+        "navigation",
+        "permission"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/mobile-app/SKILL.md",
+      "sha256": "8e9a92a54c26a98d612a45aa3684410cda52973e1176d3149744bdc1c316de8b"
+    },
+    {
+      "name": "mobile-offline-sync",
+      "category": "mobile",
+      "description": "Plan offline-first state reconciliation for an authorized mobile application.",
+      "tags": [
+        "cache",
+        "conflict",
+        "mobile",
+        "offline",
+        "sync"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/mobile-offline-sync/SKILL.md",
+      "sha256": "7de2bdaf268b69adbc8c25a588db67432e18f6d9d61ef7956daf7275e5e4cc84"
+    }
+  ]
+}

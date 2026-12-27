@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "frontend",
+  "skills": [
+    {
+      "name": "design-system-review",
+      "category": "frontend",
+      "description": "Audit reusable visual tokens and components for consistency without requiring a redesign.",
+      "tags": [
+        "components",
+        "design",
+        "review",
+        "system",
+        "tokens",
+        "ui"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/design-system-review/SKILL.md",
+      "sha256": "5558b3be4e1eae76f043324ef46b2f4319b2f85513f43cd3d902fda5d0f29b37"
+    },
+    {
+      "name": "form-resilience",
+      "category": "frontend",
+      "description": "Design user-facing forms that preserve drafts and prevent accidental duplicate submissions.",
+      "tags": [
+        "draft",
+        "form",
+        "resilience",
+        "submit",
+        "validation"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/form-resilience/SKILL.md",
+      "sha256": "9e459123acda37d120dcb09f20d581c67df10723d6dd7c432641c9b6710af77e"
+    },
+    {
+      "name": "frontend-build",
+      "category": "frontend",
+      "description": "Implement or refactor a web interface with semantic controls and measurable behavior.",
+      "tags": [
+        "build",
+        "frontend",
+        "interface",
+        "react",
+        "ui",
+        "web"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/frontend-build/SKILL.md",
+      "sha256": "e0dcc7c90b422debb22442a2b29ee21ce4447afa5258dac392211684518fac4b"
+    },
+    {
+      "name": "frontend-motion",
+      "category": "frontend",
+      "description": "Add purposeful motion to UI without layout instability or accessibility regressions.",
+      "tags": [
+        "animation",
+        "frontend",
+        "motion",
+        "reduced",
+        "transitions"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/frontend-motion/SKILL.md",
+      "sha256": "12d64f6f5a731cf14bcb346a5cddc40255739bf2cccc6a1188f40d9969579113"
+    },
+    {
+      "name": "state-boundaries",
+      "category": "frontend",
+      "description": "Model frontend state and asynchronous transitions without stale results or duplicate updates.",
+      "tags": [
+        "async",
+        "boundaries",
+        "race",
+        "react",
+        "state",
+        "ui"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/state-boundaries/SKILL.md",
+      "sha256": "e30d522088c3b5c41bc5cc0df59b0e0e3b28cec298a32b4900df295a58d425ec"
+    }
+  ]
+}

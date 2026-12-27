@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "integrations",
+  "skills": [
+    {
+      "name": "api-provider-adapter",
+      "category": "integrations",
+      "description": "Design a replaceable external-service adapter with versioned contracts and safe fallbacks.",
+      "tags": [
+        "adapter",
+        "api",
+        "error",
+        "provider",
+        "quota"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/api-provider-adapter/SKILL.md",
+      "sha256": "b148dd4854caf7d6cd9bc734e64b7625a7a2484a3f137a0f9b874796752ecaf7"
+    },
+    {
+      "name": "whatsapp-agent-integration",
+      "category": "integrations",
+      "description": "Design a consent-based WhatsApp business agent integration using authorized APIs.",
+      "tags": [
+        "agent",
+        "integration",
+        "integrations",
+        "messaging",
+        "webhook",
+        "whatsapp"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/whatsapp-agent-integration/SKILL.md",
+      "sha256": "9e130cffe2abe86dd7c31221ae83a896d2e6863b6a2b7189a7a1cef8d7888676"
+    }
+  ]
+}

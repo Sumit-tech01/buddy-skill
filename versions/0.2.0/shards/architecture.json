@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "architecture",
+  "skills": [
+    {
+      "name": "architecture-review",
+      "category": "architecture",
+      "description": "Evaluate a proposed system architecture and make its critical tradeoffs explicit.",
+      "tags": [
+        "architecture",
+        "decision",
+        "design",
+        "review",
+        "system",
+        "tradeoff"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/architecture-review/SKILL.md",
+      "sha256": "13be6bc0d8ac0cb9e90dea9f95525a9e9a78b4430e5632bf9fc8f4e8c39b01f4"
+    },
+    {
+      "name": "domain-modeling",
+      "category": "architecture",
+      "description": "Refine domain vocabulary and decision boundaries through examples and lightweight records.",
+      "tags": [
+        "adr",
+        "bounded",
+        "context",
+        "domain",
+        "glossary",
+        "model",
+        "modeling"
+      ],
+      "status": "reviewed-adaptation",
+      "active": true,
+      "source": {
+        "repository": "https://github.com/mattpocock/skills",
+        "path": "skills/engineering/domain-modeling/SKILL.md",
+        "blob_sha": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+        "license": "MIT",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "notices/mattpocock-skills-MIT.txt"
+      },
+      "path": "versions/0.2.0/skills/domain-modeling/SKILL.md",
+      "sha256": "b51cccdf7bc8bcee56f5d05308ace6325ef64d65da7440f5f889316064333374"
+    },
+    {
+      "name": "observability-plan",
+      "category": "architecture",
+      "description": "Design useful telemetry and operational alerts without collecting sensitive data.",
+      "tags": [
+        "alerts",
+        "logs",
+        "metrics",
+        "observability",
+        "plan",
+        "traces"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/observability-plan/SKILL.md",
+      "sha256": "e7983bba752dc0e4828edad3a546941dfd85ab1e38fbc66c82cc25dc9553e522"
+    },
+    {
+      "name": "reliability-budget",
+      "category": "architecture",
+      "description": "Define practical latency, reliability and recovery objectives for a system.",
+      "tags": [
+        "availability",
+        "budget",
+        "latency",
+        "recovery",
+        "reliability",
+        "slo"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/reliability-budget/SKILL.md",
+      "sha256": "ffc4745bd01fd43dfc41ba68b78648b981ee2a2bd86c44978c24cf65e58989dc"
+    },
+    {
+      "name": "tenancy-isolation",
+      "category": "architecture",
+      "description": "Review multitenant architecture so data and jobs remain within the intended account.",
+      "tags": [
+        "auth",
+        "isolation",
+        "multitenant",
+        "tenancy"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/tenancy-isolation/SKILL.md",
+      "sha256": "23f8eb2d045aa4ee51b96cdab0904a509252bdc2513e5f51828fb76c243e7271"
+    }
+  ]
+}

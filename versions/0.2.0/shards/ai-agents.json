@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "ai-agents",
+  "skills": [
+    {
+      "name": "agent-evaluation",
+      "category": "ai-agents",
+      "description": "Build an evaluation suite for an agent using labeled tasks and observable outcomes.",
+      "tags": [
+        "accuracy",
+        "agent",
+        "benchmark",
+        "eval",
+        "evaluation",
+        "quality"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/agent-evaluation/SKILL.md",
+      "sha256": "27d6308e2d53b69bab9e1d47827e3c34b0fc7528a2da18b1226b02f7b5bcf647"
+    },
+    {
+      "name": "prompt-boundaries",
+      "category": "ai-agents",
+      "description": "Review prompt and context boundaries to keep instructions separate from untrusted data.",
+      "tags": [
+        "boundaries",
+        "context",
+        "data",
+        "injection",
+        "prompt",
+        "trust"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/prompt-boundaries/SKILL.md",
+      "sha256": "3fad0220c40be1b523e561b90374b54f0afeb1fb113486593d63cba02ca8f33a"
+    },
+    {
+      "name": "retrieval-evaluation",
+      "category": "ai-agents",
+      "description": "Build or assess a retrieval-augmented generation workflow using grounded examples.",
+      "tags": [
+        "agents",
+        "ai",
+        "embeddings",
+        "evaluation",
+        "rag",
+        "retrieval"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/retrieval-evaluation/SKILL.md",
+      "sha256": "18b669fb106bd81f52cb63f117376fe3e1a3e9b1f138ad0eb19bf4b4f00f2396"
+    },
+    {
+      "name": "tool-calling-agent",
+      "category": "ai-agents",
+      "description": "Design a structured tool-calling agent with authorization boundaries and evaluation.",
+      "tags": [
+        "agent",
+        "agents",
+        "ai",
+        "calling",
+        "llm",
+        "schema",
+        "tool",
+        "tools"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/tool-calling-agent/SKILL.md",
+      "sha256": "807fdf8332a6c21a8b956cc84afe1e5b2f5b56fdd9e7517f8ff45bcff3c0c831"
+    },
+    {
+      "name": "voice-agent-latency",
+      "category": "ai-agents",
+      "description": "Measure and diagnose speech interaction delay and interruption handling using synthetic sessions.",
+      "tags": [
+        "agent",
+        "audio",
+        "interruption",
+        "latency",
+        "speech",
+        "voice"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/voice-agent-latency/SKILL.md",
+      "sha256": "022353546b5b736ee4f5bd0a49af66346cdc66837b91c03e57effc168556739e"
+    }
+  ]
+}

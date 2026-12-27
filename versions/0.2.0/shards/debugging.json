@@ -1,0 +1,61 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "debugging",
+  "skills": [
+    {
+      "name": "concurrency-debug",
+      "category": "debugging",
+      "description": "Reproduce races and ordering defects deterministically before changing synchronization.",
+      "tags": [
+        "concurrency",
+        "concurrent",
+        "deadlock",
+        "debug",
+        "ordering",
+        "race",
+        "thread"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/concurrency-debug/SKILL.md",
+      "sha256": "08e1e6da54a5b48b289a1007a354d4ac8f95e2b71ec84f68cd2b0a1642850990"
+    },
+    {
+      "name": "dependency-repair",
+      "category": "debugging",
+      "description": "Investigate dependency or runtime compatibility failures using reproducible locked environments.",
+      "tags": [
+        "compatibility",
+        "dependency",
+        "lockfile",
+        "repair",
+        "runtime",
+        "version"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/dependency-repair/SKILL.md",
+      "sha256": "703147ddf734af94d2172c9e2c7f1084a7bde3fe32e32206855df0eca67a06f0"
+    },
+    {
+      "name": "repro-first",
+      "category": "debugging",
+      "description": "Investigate a software defect using a minimal reproducible example before changing code.",
+      "tags": [
+        "bug",
+        "debug",
+        "debugging",
+        "first",
+        "minimal",
+        "regression",
+        "repro",
+        "reproduce"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/repro-first/SKILL.md",
+      "sha256": "01e91f02a4a79f8504fbeea62ec20588103953f2c1788ed90f31e12e3fdaeb3f"
+    }
+  ]
+}

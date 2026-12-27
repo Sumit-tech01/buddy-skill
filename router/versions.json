@@ -1,0 +1,10 @@
+{
+  "0.1.0": {
+    "sha256": "20efca8174882723198f238185abea5d51d1829f220352280afb440ae8c2b168",
+    "path": "router/versions/0.1.0/SKILL.md"
+  },
+  "0.2.0": {
+    "sha256": "acfeff56af93f083d3d08961ae659f358599cec7c75bf566ced9f42fc9ee8d99",
+    "path": "router/versions/0.2.0/SKILL.md"
+  }
+}

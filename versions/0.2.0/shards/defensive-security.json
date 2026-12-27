@@ -1,0 +1,79 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "defensive-security",
+  "skills": [
+    {
+      "name": "dependency-risk-review",
+      "category": "defensive-security",
+      "description": "Assess authorized dependency vulnerability claims and prioritize safe remediation.",
+      "tags": [
+        "dependency",
+        "patch",
+        "review",
+        "risk",
+        "sbom",
+        "security",
+        "vulnerability"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/dependency-risk-review/SKILL.md",
+      "sha256": "8adfa5a67d793f22d14759758bb33b4bce774cf29a073cd93231dca90340d725"
+    },
+    {
+      "name": "incident-readiness",
+      "category": "defensive-security",
+      "description": "Prepare an authorized defensive incident response checklist focused on evidence and restoration.",
+      "tags": [
+        "containment",
+        "incident",
+        "readiness",
+        "recovery",
+        "response",
+        "security"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/incident-readiness/SKILL.md",
+      "sha256": "1b6902f213044ed146a6ecdeb07b32111d38850b9599f519a37df1afdcdcbb51"
+    },
+    {
+      "name": "malware-analysis-hygiene",
+      "category": "defensive-security",
+      "description": "Organize defensive triage of suspicious artifacts without execution or offensive tooling.",
+      "tags": [
+        "analysis",
+        "artifact",
+        "defensive",
+        "hygiene",
+        "incident",
+        "malware",
+        "safe",
+        "security",
+        "suspicious",
+        "triage"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/malware-analysis-hygiene/SKILL.md",
+      "sha256": "208e008dece653104b32096a62c4d0b7893536bdb4f93c73ed979ff8f16f5d04"
+    },
+    {
+      "name": "secure-review",
+      "category": "defensive-security",
+      "description": "Review authorized source code and configuration for defensive security and privacy risks.",
+      "tags": [
+        "authorization",
+        "defensive",
+        "review",
+        "secure",
+        "security"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/secure-review/SKILL.md",
+      "sha256": "0e633e198dc45212cecf05196e8b2ffa5fc888afac0fd178353ff5c181ce0d75"
+    }
+  ]
+}

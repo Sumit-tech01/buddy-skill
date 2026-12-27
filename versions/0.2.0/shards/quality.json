@@ -1,0 +1,96 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "quality",
+  "skills": [
+    {
+      "name": "accessibility-audit",
+      "category": "quality",
+      "description": "Review interface accessibility and fix actionable barriers with reproducible evidence.",
+      "tags": [
+        "accessibility",
+        "audit",
+        "contrast",
+        "keyboard",
+        "quality",
+        "wcag"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/accessibility-audit/SKILL.md",
+      "sha256": "e43810737e7a708aee78906d2ab2e49a00cbd9a70e1a564f233c048613216787"
+    },
+    {
+      "name": "completion-evidence",
+      "category": "quality",
+      "description": "Ground completion and passing-test statements in fresh, directly relevant verification evidence.",
+      "tags": [
+        "before",
+        "claims",
+        "completion",
+        "evidence",
+        "verification"
+      ],
+      "status": "reviewed-adaptation",
+      "active": true,
+      "source": {
+        "repository": "https://github.com/obra/superpowers",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+        "license": "MIT",
+        "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "notice": "notices/obra-superpowers-MIT.txt"
+      },
+      "path": "versions/0.2.0/skills/completion-evidence/SKILL.md",
+      "sha256": "33a1a6eb2c8a1cb35f17c6bc7397cf24119428f5352904e5eb1487c4032e89bf"
+    },
+    {
+      "name": "performance-budget",
+      "category": "quality",
+      "description": "Measure performance bottlenecks before making web or backend optimizations.",
+      "tags": [
+        "budget",
+        "latency",
+        "measurement",
+        "performance",
+        "quality"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/performance-budget/SKILL.md",
+      "sha256": "029187ddd8f43fe9f95c3228366a9bd8e27466928246ae063c7615049bc2be0a"
+    },
+    {
+      "name": "privacy-data-minimization",
+      "category": "quality",
+      "description": "Review how a product collects, stores and exposes personal data.",
+      "tags": [
+        "data",
+        "minimization",
+        "privacy",
+        "retention"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/privacy-data-minimization/SKILL.md",
+      "sha256": "e4f2ede92b2c406addc07c1a3bca9cae15b011ca9c7da4be9347e391f0e7107f"
+    },
+    {
+      "name": "structured-data-report",
+      "category": "quality",
+      "description": "Build a trustworthy data analysis or reporting workflow with source lineage and reproducible calculations.",
+      "tags": [
+        "analysis",
+        "chart",
+        "data",
+        "metrics",
+        "report",
+        "structured"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/structured-data-report/SKILL.md",
+      "sha256": "c27aa868a854ea5c93cdc4e1dd4710b8343dc2fa01601e9ca561a05861ac2842"
+    }
+  ]
+}

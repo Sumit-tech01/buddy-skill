@@ -1,0 +1,69 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "documentation",
+  "skills": [
+    {
+      "name": "decision-record",
+      "category": "documentation",
+      "description": "Write a narrowly scoped architecture decision record with rationale and consequences.",
+      "tags": [
+        "adr",
+        "architecture",
+        "decision",
+        "record",
+        "tradeoff"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/decision-record/SKILL.md",
+      "sha256": "610835f77ff70ae10ebdb7fd02ae000488aaf2a914bdbbef4c26d99fda800a85"
+    },
+    {
+      "name": "engineering-report",
+      "category": "documentation",
+      "description": "Summarize engineering progress honestly for a stakeholder or PR reviewer.",
+      "tags": [
+        "documentation",
+        "engineering",
+        "evidence",
+        "report",
+        "status"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/engineering-report/SKILL.md",
+      "sha256": "73aaca5e73d1d78003d8b10abc2f9eda5f50422e33acb28ae1e2125bdb860ebf"
+    },
+    {
+      "name": "repository-onboarding",
+      "category": "documentation",
+      "description": "Prepare concise project onboarding using source-backed prerequisites and commands.",
+      "tags": [
+        "onboarding",
+        "readme",
+        "repository",
+        "setup"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/repository-onboarding/SKILL.md",
+      "sha256": "b3e894bbf1ce928d4b7b91ba56974215debde56a87afd5156cb09968af63ed1f"
+    },
+    {
+      "name": "technical-docs",
+      "category": "documentation",
+      "description": "Write maintainable technical documentation and how-to guides grounded in the code.",
+      "tags": [
+        "docs",
+        "documentation",
+        "guide",
+        "technical"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/technical-docs/SKILL.md",
+      "sha256": "0685a01af90c25c4d3e608c702e843925fd535f01c664fb941c9b7394aec4ce2"
+    }
+  ]
+}

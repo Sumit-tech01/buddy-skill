@@ -1,0 +1,59 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "ci-cd",
+  "skills": [
+    {
+      "name": "ci-failure-triage",
+      "category": "ci-cd",
+      "description": "Read a failed CI job and distinguish implementation defects from infrastructure or permission failures.",
+      "tags": [
+        "ci",
+        "failure",
+        "lint",
+        "logs",
+        "triage",
+        "typecheck",
+        "workflow"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/ci-failure-triage/SKILL.md",
+      "sha256": "0916e8c2f4d39cf8eb6a571a3f91e85554b408af7da05e50dccbbfaf7338ea71"
+    },
+    {
+      "name": "pipeline-reliability",
+      "category": "ci-cd",
+      "description": "Create or repair CI/CD workflows with bounded permissions and reproducible tests.",
+      "tags": [
+        "cd",
+        "ci",
+        "pipeline",
+        "reliability",
+        "runner",
+        "workflows"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/pipeline-reliability/SKILL.md",
+      "sha256": "707d629502974c7c76902acc263b73b587adb0a326e5901e46f4020b4df78815"
+    },
+    {
+      "name": "release-check",
+      "category": "ci-cd",
+      "description": "Plan release gates and artifact verification without automatically publishing.",
+      "tags": [
+        "artifact",
+        "check",
+        "deployment",
+        "package",
+        "release",
+        "version"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/release-check/SKILL.md",
+      "sha256": "c3c4754a2d1635519b887a3fcd49690ea87165652b909250a731fed86c85624c"
+    }
+  ]
+}

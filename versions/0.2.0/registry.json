@@ -1,0 +1,789 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "skills": [
+    {
+      "name": "frontend-build",
+      "category": "frontend",
+      "description": "Implement or refactor a web interface with semantic controls and measurable behavior.",
+      "tags": [
+        "build",
+        "frontend",
+        "interface",
+        "react",
+        "ui",
+        "web"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "frontend-motion",
+      "category": "frontend",
+      "description": "Add purposeful motion to UI without layout instability or accessibility regressions.",
+      "tags": [
+        "animation",
+        "frontend",
+        "motion",
+        "reduced",
+        "transitions"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "api-contract",
+      "category": "backend",
+      "description": "Design or change a backend API with explicit input, authorization and error contracts.",
+      "tags": [
+        "api",
+        "backend",
+        "contract",
+        "endpoint",
+        "http",
+        "rest"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "database-migration",
+      "category": "backend",
+      "description": "Plan and test backward-compatible schema or data migrations.",
+      "tags": [
+        "backend",
+        "backfill",
+        "database",
+        "migration",
+        "rollback",
+        "schema"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "mobile-app",
+      "category": "mobile",
+      "description": "Design or implement portable mobile flows with offline and permission handling.",
+      "tags": [
+        "app",
+        "device",
+        "mobile",
+        "navigation",
+        "permission"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "architecture-review",
+      "category": "architecture",
+      "description": "Evaluate a proposed system architecture and make its critical tradeoffs explicit.",
+      "tags": [
+        "architecture",
+        "decision",
+        "design",
+        "review",
+        "system",
+        "tradeoff"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "repro-first",
+      "category": "debugging",
+      "description": "Investigate a software defect using a minimal reproducible example before changing code.",
+      "tags": [
+        "bug",
+        "debug",
+        "debugging",
+        "first",
+        "minimal",
+        "regression",
+        "repro",
+        "reproduce"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "regression-testing",
+      "category": "testing",
+      "description": "Design deterministic regression tests and select appropriate unit, integration and end-to-end coverage.",
+      "tags": [
+        "baseline",
+        "control",
+        "fixture",
+        "regression",
+        "test",
+        "testing"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "release-qa",
+      "category": "testing",
+      "description": "Verify a release candidate using representative flows and a go/no-go checklist.",
+      "tags": [
+        "qa",
+        "readiness",
+        "release",
+        "smoke",
+        "testing"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "technical-docs",
+      "category": "documentation",
+      "description": "Write maintainable technical documentation and how-to guides grounded in the code.",
+      "tags": [
+        "docs",
+        "documentation",
+        "guide",
+        "technical"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "engineering-report",
+      "category": "documentation",
+      "description": "Summarize engineering progress honestly for a stakeholder or PR reviewer.",
+      "tags": [
+        "documentation",
+        "engineering",
+        "evidence",
+        "report",
+        "status"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "pipeline-reliability",
+      "category": "ci-cd",
+      "description": "Create or repair CI/CD workflows with bounded permissions and reproducible tests.",
+      "tags": [
+        "cd",
+        "ci",
+        "pipeline",
+        "reliability",
+        "runner",
+        "workflows"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "workflow-design",
+      "category": "automation",
+      "description": "Design a reliable scheduled or event-driven automation with durable state and dry-run behavior.",
+      "tags": [
+        "automation",
+        "design",
+        "dry",
+        "run",
+        "trigger",
+        "workflow"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "tool-calling-agent",
+      "category": "ai-agents",
+      "description": "Design a structured tool-calling agent with authorization boundaries and evaluation.",
+      "tags": [
+        "agent",
+        "agents",
+        "ai",
+        "calling",
+        "llm",
+        "schema",
+        "tool",
+        "tools"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "retrieval-evaluation",
+      "category": "ai-agents",
+      "description": "Build or assess a retrieval-augmented generation workflow using grounded examples.",
+      "tags": [
+        "agents",
+        "ai",
+        "embeddings",
+        "evaluation",
+        "rag",
+        "retrieval"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "whatsapp-agent-integration",
+      "category": "integrations",
+      "description": "Design a consent-based WhatsApp business agent integration using authorized APIs.",
+      "tags": [
+        "agent",
+        "integration",
+        "integrations",
+        "messaging",
+        "webhook",
+        "whatsapp"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "accessibility-audit",
+      "category": "quality",
+      "description": "Review interface accessibility and fix actionable barriers with reproducible evidence.",
+      "tags": [
+        "accessibility",
+        "audit",
+        "contrast",
+        "keyboard",
+        "quality",
+        "wcag"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "performance-budget",
+      "category": "quality",
+      "description": "Measure performance bottlenecks before making web or backend optimizations.",
+      "tags": [
+        "budget",
+        "latency",
+        "measurement",
+        "performance",
+        "quality"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "secure-review",
+      "category": "defensive-security",
+      "description": "Review authorized source code and configuration for defensive security and privacy risks.",
+      "tags": [
+        "authorization",
+        "defensive",
+        "review",
+        "secure",
+        "security"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "malware-analysis-hygiene",
+      "category": "defensive-security",
+      "description": "Organize defensive triage of suspicious artifacts without execution or offensive tooling.",
+      "tags": [
+        "analysis",
+        "artifact",
+        "defensive",
+        "hygiene",
+        "incident",
+        "malware",
+        "safe",
+        "security",
+        "suspicious",
+        "triage"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "state-boundaries",
+      "category": "frontend",
+      "description": "Model frontend state and asynchronous transitions without stale results or duplicate updates.",
+      "tags": [
+        "async",
+        "boundaries",
+        "race",
+        "react",
+        "state",
+        "ui"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "design-system-review",
+      "category": "frontend",
+      "description": "Audit reusable visual tokens and components for consistency without requiring a redesign.",
+      "tags": [
+        "components",
+        "design",
+        "review",
+        "system",
+        "tokens",
+        "ui"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "form-resilience",
+      "category": "frontend",
+      "description": "Design user-facing forms that preserve drafts and prevent accidental duplicate submissions.",
+      "tags": [
+        "draft",
+        "form",
+        "resilience",
+        "submit",
+        "validation"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "background-jobs",
+      "category": "backend",
+      "description": "Build reliable background job state, retries and cancellation.",
+      "tags": [
+        "background",
+        "idempotency",
+        "job",
+        "jobs",
+        "queue",
+        "retry",
+        "worker"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "data-query-review",
+      "category": "backend",
+      "description": "Review SQL or storage queries for correctness, resource costs and tenant boundaries.",
+      "tags": [
+        "data",
+        "database",
+        "index",
+        "pagination",
+        "query",
+        "review",
+        "sql"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "webhook-contract",
+      "category": "backend",
+      "description": "Implement reliable authenticated inbound webhook handling with replay and duplicate protection.",
+      "tags": [
+        "callbacks",
+        "contract",
+        "idempotency",
+        "signature",
+        "webhook"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "mobile-offline-sync",
+      "category": "mobile",
+      "description": "Plan offline-first state reconciliation for an authorized mobile application.",
+      "tags": [
+        "cache",
+        "conflict",
+        "mobile",
+        "offline",
+        "sync"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "tenancy-isolation",
+      "category": "architecture",
+      "description": "Review multitenant architecture so data and jobs remain within the intended account.",
+      "tags": [
+        "auth",
+        "isolation",
+        "multitenant",
+        "tenancy"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "observability-plan",
+      "category": "architecture",
+      "description": "Design useful telemetry and operational alerts without collecting sensitive data.",
+      "tags": [
+        "alerts",
+        "logs",
+        "metrics",
+        "observability",
+        "plan",
+        "traces"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "reliability-budget",
+      "category": "architecture",
+      "description": "Define practical latency, reliability and recovery objectives for a system.",
+      "tags": [
+        "availability",
+        "budget",
+        "latency",
+        "recovery",
+        "reliability",
+        "slo"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "concurrency-debug",
+      "category": "debugging",
+      "description": "Reproduce races and ordering defects deterministically before changing synchronization.",
+      "tags": [
+        "concurrency",
+        "concurrent",
+        "deadlock",
+        "debug",
+        "ordering",
+        "race",
+        "thread"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "dependency-repair",
+      "category": "debugging",
+      "description": "Investigate dependency or runtime compatibility failures using reproducible locked environments.",
+      "tags": [
+        "compatibility",
+        "dependency",
+        "lockfile",
+        "repair",
+        "runtime",
+        "version"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "contract-fixtures",
+      "category": "testing",
+      "description": "Design integration boundary tests with reliable synthetic fixtures and version checks.",
+      "tags": [
+        "contract",
+        "fixture",
+        "fixtures",
+        "integration",
+        "mock",
+        "schema"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "test-flake-triage",
+      "category": "testing",
+      "description": "Investigate nondeterministic tests without hiding genuine defects.",
+      "tags": [
+        "flake",
+        "intermittent",
+        "test",
+        "tests",
+        "timing",
+        "triage"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "repository-onboarding",
+      "category": "documentation",
+      "description": "Prepare concise project onboarding using source-backed prerequisites and commands.",
+      "tags": [
+        "onboarding",
+        "readme",
+        "repository",
+        "setup"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "decision-record",
+      "category": "documentation",
+      "description": "Write a narrowly scoped architecture decision record with rationale and consequences.",
+      "tags": [
+        "adr",
+        "architecture",
+        "decision",
+        "record",
+        "tradeoff"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "release-check",
+      "category": "ci-cd",
+      "description": "Plan release gates and artifact verification without automatically publishing.",
+      "tags": [
+        "artifact",
+        "check",
+        "deployment",
+        "package",
+        "release",
+        "version"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "ci-failure-triage",
+      "category": "ci-cd",
+      "description": "Read a failed CI job and distinguish implementation defects from infrastructure or permission failures.",
+      "tags": [
+        "ci",
+        "failure",
+        "lint",
+        "logs",
+        "triage",
+        "typecheck",
+        "workflow"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "human-review-queue",
+      "category": "automation",
+      "description": "Design automation that holds consequential actions for human review while doing reversible work first.",
+      "tags": [
+        "approval",
+        "automation",
+        "human",
+        "queue",
+        "review"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "scheduled-digest",
+      "category": "automation",
+      "description": "Design a low-noise scheduled digest that deduplicates and distinguishes real changes from routine polling.",
+      "tags": [
+        "digest",
+        "monitor",
+        "notifications",
+        "schedule",
+        "scheduled"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "agent-evaluation",
+      "category": "ai-agents",
+      "description": "Build an evaluation suite for an agent using labeled tasks and observable outcomes.",
+      "tags": [
+        "accuracy",
+        "agent",
+        "benchmark",
+        "eval",
+        "evaluation",
+        "quality"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "prompt-boundaries",
+      "category": "ai-agents",
+      "description": "Review prompt and context boundaries to keep instructions separate from untrusted data.",
+      "tags": [
+        "boundaries",
+        "context",
+        "data",
+        "injection",
+        "prompt",
+        "trust"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "voice-agent-latency",
+      "category": "ai-agents",
+      "description": "Measure and diagnose speech interaction delay and interruption handling using synthetic sessions.",
+      "tags": [
+        "agent",
+        "audio",
+        "interruption",
+        "latency",
+        "speech",
+        "voice"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "api-provider-adapter",
+      "category": "integrations",
+      "description": "Design a replaceable external-service adapter with versioned contracts and safe fallbacks.",
+      "tags": [
+        "adapter",
+        "api",
+        "error",
+        "provider",
+        "quota"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "privacy-data-minimization",
+      "category": "quality",
+      "description": "Review how a product collects, stores and exposes personal data.",
+      "tags": [
+        "data",
+        "minimization",
+        "privacy",
+        "retention"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "structured-data-report",
+      "category": "quality",
+      "description": "Build a trustworthy data analysis or reporting workflow with source lineage and reproducible calculations.",
+      "tags": [
+        "analysis",
+        "chart",
+        "data",
+        "metrics",
+        "report",
+        "structured"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "incident-readiness",
+      "category": "defensive-security",
+      "description": "Prepare an authorized defensive incident response checklist focused on evidence and restoration.",
+      "tags": [
+        "containment",
+        "incident",
+        "readiness",
+        "recovery",
+        "response",
+        "security"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "dependency-risk-review",
+      "category": "defensive-security",
+      "description": "Assess authorized dependency vulnerability claims and prioritize safe remediation.",
+      "tags": [
+        "dependency",
+        "patch",
+        "review",
+        "risk",
+        "sbom",
+        "security",
+        "vulnerability"
+      ],
+      "status": "original",
+      "active": true
+    },
+    {
+      "name": "domain-modeling",
+      "category": "architecture",
+      "description": "Refine domain vocabulary and decision boundaries through examples and lightweight records.",
+      "tags": [
+        "adr",
+        "bounded",
+        "context",
+        "domain",
+        "glossary",
+        "model",
+        "modeling"
+      ],
+      "status": "reviewed-adaptation",
+      "active": true,
+      "source": {
+        "repository": "https://github.com/mattpocock/skills",
+        "path": "skills/engineering/domain-modeling/SKILL.md",
+        "blob_sha": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+        "license": "MIT",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "notices/mattpocock-skills-MIT.txt"
+      }
+    },
+    {
+      "name": "tdd-public-seams",
+      "category": "testing",
+      "description": "Use red-green-refactor cycles around public, observable interfaces rather than internal implementation details.",
+      "tags": [
+        "driven",
+        "green",
+        "public",
+        "red",
+        "seam",
+        "seams",
+        "tdd",
+        "test"
+      ],
+      "status": "reviewed-adaptation",
+      "active": true,
+      "source": {
+        "repository": "https://github.com/mattpocock/skills",
+        "path": "skills/engineering/tdd/SKILL.md",
+        "blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+        "license": "MIT",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "notices/mattpocock-skills-MIT.txt"
+      }
+    },
+    {
+      "name": "completion-evidence",
+      "category": "quality",
+      "description": "Ground completion and passing-test statements in fresh, directly relevant verification evidence.",
+      "tags": [
+        "before",
+        "claims",
+        "completion",
+        "evidence",
+        "verification"
+      ],
+      "status": "reviewed-adaptation",
+      "active": true,
+      "source": {
+        "repository": "https://github.com/obra/superpowers",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+        "license": "MIT",
+        "license_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "notice": "notices/obra-superpowers-MIT.txt"
+      }
+    }
+  ]
+}

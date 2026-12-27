@@ -10,7 +10,7 @@
       "approximate_stars": 358300,
       "license_note": "MIT",
       "category": "Engineering workflow; design, implementation and testing",
-      "review_status": "candidate-unreviewed",
+      "review_status": "specific-file-adaptations-reviewed; other content unreviewed",
       "active": false
     },
     {
@@ -19,7 +19,7 @@
       "approximate_stars": 344400,
       "license_note": "MIT",
       "category": "Planning, debugging, verification and collaborative workflows",
-      "review_status": "candidate-unreviewed",
+      "review_status": "specific-file-adaptations-reviewed; other content unreviewed",
       "active": false
     },
     {
@@ -62,7 +62,7 @@
       "repository": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
       "approximate_stars": 42500,
-      "license_note": "Verify repository and individual file licensing",
+      "license_note": "MIT root LICENSE verified; review individual content and terms before adaptation.",
       "category": "Copilot and engineering workflow references",
       "review_status": "candidate-unreviewed",
       "active": false
@@ -80,7 +80,7 @@
       "repository": "openai/skills",
       "url": "https://github.com/openai/skills",
       "approximate_stars": 30800,
-      "license_note": "Per-skill LICENSE.txt; review each",
+      "license_note": "Repository README marks it deprecated; recommended successor openai/plugins. Per-file license review required.",
       "category": "Agent Skills authoring and specialized workflows",
       "review_status": "candidate-unreviewed",
       "active": false
@@ -121,5 +121,6 @@
       "review_status": "candidate-unreviewed",
       "active": false
     }
-  ]
+  ],
+  "reviewed_adaptations_manifest": "versions/0.2.0/registry.json"
 }

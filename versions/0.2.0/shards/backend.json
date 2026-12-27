@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "backend",
+  "skills": [
+    {
+      "name": "api-contract",
+      "category": "backend",
+      "description": "Design or change a backend API with explicit input, authorization and error contracts.",
+      "tags": [
+        "api",
+        "backend",
+        "contract",
+        "endpoint",
+        "http",
+        "rest"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/api-contract/SKILL.md",
+      "sha256": "e2703477465775c694615f03c4350d9713bec406cfaa924b4abc4cc58cfe41ca"
+    },
+    {
+      "name": "background-jobs",
+      "category": "backend",
+      "description": "Build reliable background job state, retries and cancellation.",
+      "tags": [
+        "background",
+        "idempotency",
+        "job",
+        "jobs",
+        "queue",
+        "retry",
+        "worker"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/background-jobs/SKILL.md",
+      "sha256": "64555c73f2345a1b8d91a301193f97ecbf5c4d1378e2c92f6944f8e48c09c8fa"
+    },
+    {
+      "name": "data-query-review",
+      "category": "backend",
+      "description": "Review SQL or storage queries for correctness, resource costs and tenant boundaries.",
+      "tags": [
+        "data",
+        "database",
+        "index",
+        "pagination",
+        "query",
+        "review",
+        "sql"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/data-query-review/SKILL.md",
+      "sha256": "1cab6c88da030bada0fea746332bfa4b3bb1379135e6f5e64bbf9b8000fd342b"
+    },
+    {
+      "name": "database-migration",
+      "category": "backend",
+      "description": "Plan and test backward-compatible schema or data migrations.",
+      "tags": [
+        "backend",
+        "backfill",
+        "database",
+        "migration",
+        "rollback",
+        "schema"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/database-migration/SKILL.md",
+      "sha256": "85cb44bb2010cfe6810517aa1ef6cce3c65d9bfdd0137721d63f78cf56242ef5"
+    },
+    {
+      "name": "webhook-contract",
+      "category": "backend",
+      "description": "Implement reliable authenticated inbound webhook handling with replay and duplicate protection.",
+      "tags": [
+        "callbacks",
+        "contract",
+        "idempotency",
+        "signature",
+        "webhook"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/webhook-contract/SKILL.md",
+      "sha256": "c720b8cb00051219c6fb5b2f7e4ed8d3656dedf2a148fe6a04dca61f760141bf"
+    }
+  ]
+}

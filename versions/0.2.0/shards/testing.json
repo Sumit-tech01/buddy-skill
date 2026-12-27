@@ -1,0 +1,101 @@
+{
+  "schema": 2,
+  "version": "0.2.0",
+  "category": "testing",
+  "skills": [
+    {
+      "name": "contract-fixtures",
+      "category": "testing",
+      "description": "Design integration boundary tests with reliable synthetic fixtures and version checks.",
+      "tags": [
+        "contract",
+        "fixture",
+        "fixtures",
+        "integration",
+        "mock",
+        "schema"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/contract-fixtures/SKILL.md",
+      "sha256": "066a1c8c1e0c4d2ad8c71b1ec85c266f30c1d77a065362db5836b60ecf5ec17a"
+    },
+    {
+      "name": "regression-testing",
+      "category": "testing",
+      "description": "Design deterministic regression tests and select appropriate unit, integration and end-to-end coverage.",
+      "tags": [
+        "baseline",
+        "control",
+        "fixture",
+        "regression",
+        "test",
+        "testing"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/regression-testing/SKILL.md",
+      "sha256": "9bfe7ff34688154a780e1068d95cb5f2a50ada48fe0d0544760b8803bdbbc0e6"
+    },
+    {
+      "name": "release-qa",
+      "category": "testing",
+      "description": "Verify a release candidate using representative flows and a go/no-go checklist.",
+      "tags": [
+        "qa",
+        "readiness",
+        "release",
+        "smoke",
+        "testing"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/release-qa/SKILL.md",
+      "sha256": "2e4c2c3ff3113864102ab6998ca2d7b396c7a1991dad4c68335221b4317e0dd3"
+    },
+    {
+      "name": "tdd-public-seams",
+      "category": "testing",
+      "description": "Use red-green-refactor cycles around public, observable interfaces rather than internal implementation details.",
+      "tags": [
+        "driven",
+        "green",
+        "public",
+        "red",
+        "seam",
+        "seams",
+        "tdd",
+        "test"
+      ],
+      "status": "reviewed-adaptation",
+      "active": true,
+      "source": {
+        "repository": "https://github.com/mattpocock/skills",
+        "path": "skills/engineering/tdd/SKILL.md",
+        "blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+        "license": "MIT",
+        "license_blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+        "notice": "notices/mattpocock-skills-MIT.txt"
+      },
+      "path": "versions/0.2.0/skills/tdd-public-seams/SKILL.md",
+      "sha256": "4de07b095a9800efd133676286eda66274f61e6593d4b6bdc4164da3458a3a67"
+    },
+    {
+      "name": "test-flake-triage",
+      "category": "testing",
+      "description": "Investigate nondeterministic tests without hiding genuine defects.",
+      "tags": [
+        "flake",
+        "intermittent",
+        "test",
+        "tests",
+        "timing",
+        "triage"
+      ],
+      "status": "original",
+      "active": true,
+      "path": "versions/0.2.0/skills/test-flake-triage/SKILL.md",
+      "sha256": "79ce67386fb7ff2e16dbc3d4f687b768fcc2f608fc1fece6bedc2174a7409d7f"
+    }
+  ]
+}
