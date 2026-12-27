@@ -75,3 +75,7 @@ The CLI reads a local source checkout for inspection, integrity checks and one-f
 ## Contribute
 
 Propose a focused skill name, category, action-oriented description, clear boundaries, workflow and completion evidence. Add a unique `skills/<name>/SKILL.md` entry and update the catalog hash and router digest together. Run validation and tests before requesting review.
+
+## High-star expansion research
+
+The [reference-only source index](catalog/sources.json) records 13 high-interest GitHub source repositories and their approximate star counts as observed on 27 December 2026. These are discovery candidates, not installed or active skills. Stars indicate interest, not quality, security or suitability. Review exact source revision, individual license and attribution conditions, task quality, safety and reproducible behavior before selecting any external skill. No automatic cloning, copying or execution occurs. The router does not read this reference index.

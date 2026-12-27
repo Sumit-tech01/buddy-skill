@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "kind": "reference-only-discovery-index",
+  "observed_on": "2026-12-27",
+  "notice": "Approximate parent-verified GitHub star snapshot. Popularity is not a quality or safety guarantee. These sources are NOT part of the active skill catalog; no files imported, executed or auto-loaded. Individual skill provenance, license, attribution, maintenance, suitability and safe actions require a review before activation.",
+  "sources": [
+    {
+      "repository": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "approximate_stars": 358300,
+      "license_note": "MIT",
+      "category": "Engineering workflow; design, implementation and testing",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "approximate_stars": 344400,
+      "license_note": "MIT",
+      "category": "Planning, debugging, verification and collaborative workflows",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "approximate_stars": 212700,
+      "license_note": "Mixed; verify individual skill license",
+      "category": "General skill patterns and document workflows",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "approximate_stars": 173500,
+      "license_note": "MIT",
+      "category": "Frontend and interface design",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "approximate_stars": 146000,
+      "license_note": "MIT",
+      "category": "Product and development workflow",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "approximate_stars": 44100,
+      "license_note": "MIT",
+      "category": "Engineering agent roles and workflows",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "approximate_stars": 42500,
+      "license_note": "Verify repository and individual file licensing",
+      "category": "Copilot and engineering workflow references",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "approximate_stars": 36400,
+      "license_note": "MIT",
+      "category": "Frontend frameworks and performance",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "approximate_stars": 30800,
+      "license_note": "Per-skill LICENSE.txt; review each",
+      "category": "Agent Skills authoring and specialized workflows",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "approximate_stars": 19100,
+      "license_note": "Apache-2.0",
+      "category": "UI design workflows",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills",
+      "approximate_stars": 9200,
+      "license_note": "CC-BY-SA-4.0; review derivative/attribution obligations",
+      "category": "Defensive security review only",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "cloudflare/skills",
+      "url": "https://github.com/cloudflare/skills",
+      "approximate_stars": 3800,
+      "license_note": "Apache-2.0",
+      "category": "Cloud application and deployment",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    },
+    {
+      "repository": "microsoft/skills",
+      "url": "https://github.com/microsoft/skills",
+      "approximate_stars": 3400,
+      "license_note": "MIT",
+      "category": "Development, cloud and productivity",
+      "review_status": "candidate-unreviewed",
+      "active": false
+    }
+  ]
+}

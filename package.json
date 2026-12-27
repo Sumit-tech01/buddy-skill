@@ -19,6 +19,7 @@
     "router",
     "catalog.json",
     "skills",
-    "README.md"
+    "README.md",
+    "catalog"
   ]
 }
