@@ -1,0 +1,24 @@
+{
+  "name": "buddy-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-file router for on-demand Agent Skills",
+  "type": "module",
+  "bin": {
+    "buddy-skill": "bin/buddy-skill.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node bin/buddy-skill.js validate"
+  },
+  "files": [
+    "bin",
+    "router",
+    "catalog.json",
+    "skills",
+    "README.md"
+  ]
+}

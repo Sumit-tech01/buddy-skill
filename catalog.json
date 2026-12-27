@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "repository": "https://github.com/Sumit-tech01/buddy-skill",
+  "skills": [
+    {
+      "name": "frontend-build",
+      "category": "frontend",
+      "description": "Implement or refactor a web interface with semantic controls and measurable behavior.",
+      "path": "skills/frontend-build/SKILL.md",
+      "sha256": "e0dcc7c90b422debb22442a2b29ee21ce4447afa5258dac392211684518fac4b"
+    },
+    {
+      "name": "frontend-motion",
+      "category": "frontend",
+      "description": "Add purposeful motion to UI without layout instability or accessibility regressions.",
+      "path": "skills/frontend-motion/SKILL.md",
+      "sha256": "12d64f6f5a731cf14bcb346a5cddc40255739bf2cccc6a1188f40d9969579113"
+    },
+    {
+      "name": "api-contract",
+      "category": "backend",
+      "description": "Design or change a backend API with explicit input, authorization and error contracts.",
+      "path": "skills/api-contract/SKILL.md",
+      "sha256": "e2703477465775c694615f03c4350d9713bec406cfaa924b4abc4cc58cfe41ca"
+    },
+    {
+      "name": "database-migration",
+      "category": "backend",
+      "description": "Plan and test backward-compatible schema or data migrations.",
+      "path": "skills/database-migration/SKILL.md",
+      "sha256": "85cb44bb2010cfe6810517aa1ef6cce3c65d9bfdd0137721d63f78cf56242ef5"
+    },
+    {
+      "name": "mobile-app",
+      "category": "mobile",
+      "description": "Design or implement portable mobile flows with offline and permission handling.",
+      "path": "skills/mobile-app/SKILL.md",
+      "sha256": "8e9a92a54c26a98d612a45aa3684410cda52973e1176d3149744bdc1c316de8b"
+    },
+    {
+      "name": "architecture-review",
+      "category": "architecture",
+      "description": "Evaluate a proposed system architecture and make its critical tradeoffs explicit.",
+      "path": "skills/architecture-review/SKILL.md",
+      "sha256": "13be6bc0d8ac0cb9e90dea9f95525a9e9a78b4430e5632bf9fc8f4e8c39b01f4"
+    },
+    {
+      "name": "repro-first",
+      "category": "debugging",
+      "description": "Investigate a software defect using a minimal reproducible example before changing code.",
+      "path": "skills/repro-first/SKILL.md",
+      "sha256": "01e91f02a4a79f8504fbeea62ec20588103953f2c1788ed90f31e12e3fdaeb3f"
+    },
+    {
+      "name": "regression-testing",
+      "category": "testing",
+      "description": "Design deterministic regression tests and select appropriate unit, integration and end-to-end coverage.",
+      "path": "skills/regression-testing/SKILL.md",
+      "sha256": "9bfe7ff34688154a780e1068d95cb5f2a50ada48fe0d0544760b8803bdbbc0e6"
+    },
+    {
+      "name": "release-qa",
+      "category": "testing",
+      "description": "Verify a release candidate using representative flows and a go/no-go checklist.",
+      "path": "skills/release-qa/SKILL.md",
+      "sha256": "2e4c2c3ff3113864102ab6998ca2d7b396c7a1991dad4c68335221b4317e0dd3"
+    },
+    {
+      "name": "technical-docs",
+      "category": "documentation",
+      "description": "Write maintainable technical documentation and how-to guides grounded in the code.",
+      "path": "skills/technical-docs/SKILL.md",
+      "sha256": "0685a01af90c25c4d3e608c702e843925fd535f01c664fb941c9b7394aec4ce2"
+    },
+    {
+      "name": "engineering-report",
+      "category": "documentation",
+      "description": "Summarize engineering progress honestly for a stakeholder or PR reviewer.",
+      "path": "skills/engineering-report/SKILL.md",
+      "sha256": "73aaca5e73d1d78003d8b10abc2f9eda5f50422e33acb28ae1e2125bdb860ebf"
+    },
+    {
+      "name": "pipeline-reliability",
+      "category": "ci-cd",
+      "description": "Create or repair CI/CD workflows with bounded permissions and reproducible tests.",
+      "path": "skills/pipeline-reliability/SKILL.md",
+      "sha256": "707d629502974c7c76902acc263b73b587adb0a326e5901e46f4020b4df78815"
+    },
+    {
+      "name": "workflow-design",
+      "category": "automation",
+      "description": "Design a reliable scheduled or event-driven automation with durable state and dry-run behavior.",
+      "path": "skills/workflow-design/SKILL.md",
+      "sha256": "e538f36cb53bd1077ccd6d341af7342b0e37559dd58fd9143d960c739e962052"
+    },
+    {
+      "name": "tool-calling-agent",
+      "category": "ai-agents",
+      "description": "Design a structured tool-calling agent with authorization boundaries and evaluation.",
+      "path": "skills/tool-calling-agent/SKILL.md",
+      "sha256": "807fdf8332a6c21a8b956cc84afe1e5b2f5b56fdd9e7517f8ff45bcff3c0c831"
+    },
+    {
+      "name": "retrieval-evaluation",
+      "category": "ai-agents",
+      "description": "Build or assess a retrieval-augmented generation workflow using grounded examples.",
+      "path": "skills/retrieval-evaluation/SKILL.md",
+      "sha256": "18b669fb106bd81f52cb63f117376fe3e1a3e9b1f138ad0eb19bf4b4f00f2396"
+    },
+    {
+      "name": "whatsapp-agent-integration",
+      "category": "integrations",
+      "description": "Design a consent-based WhatsApp business agent integration using authorized APIs.",
+      "path": "skills/whatsapp-agent-integration/SKILL.md",
+      "sha256": "9e130cffe2abe86dd7c31221ae83a896d2e6863b6a2b7189a7a1cef8d7888676"
+    },
+    {
+      "name": "accessibility-audit",
+      "category": "quality",
+      "description": "Review interface accessibility and fix actionable barriers with reproducible evidence.",
+      "path": "skills/accessibility-audit/SKILL.md",
+      "sha256": "e43810737e7a708aee78906d2ab2e49a00cbd9a70e1a564f233c048613216787"
+    },
+    {
+      "name": "performance-budget",
+      "category": "quality",
+      "description": "Measure performance bottlenecks before making web or backend optimizations.",
+      "path": "skills/performance-budget/SKILL.md",
+      "sha256": "029187ddd8f43fe9f95c3228366a9bd8e27466928246ae063c7615049bc2be0a"
+    },
+    {
+      "name": "secure-review",
+      "category": "defensive-security",
+      "description": "Review authorized source code and configuration for defensive security and privacy risks.",
+      "path": "skills/secure-review/SKILL.md",
+      "sha256": "0e633e198dc45212cecf05196e8b2ffa5fc888afac0fd178353ff5c181ce0d75"
+    },
+    {
+      "name": "malware-analysis-hygiene",
+      "category": "defensive-security",
+      "description": "Organize defensive triage of suspicious artifacts without execution or offensive tooling.",
+      "path": "skills/malware-analysis-hygiene/SKILL.md",
+      "sha256": "208e008dece653104b32096a62c4d0b7893536bdb4f93c73ed979ff8f16f5d04"
+    }
+  ]
+}
